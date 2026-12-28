@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <TargetFramework>net48</TargetFramework><OutputType>WinExe</OutputType>
+  <ApplicationIcon>app.ico</ApplicationIcon><ApplicationManifest>app.manifest</ApplicationManifest>
+  <LangVersion>latest</LangVersion>
+ </PropertyGroup>
+ <ItemGroup>
+  <Reference Include="System.Windows.Forms"/><Reference Include="System.Drawing"/>
+  <PackageReference Include="Microsoft.Windows.SDK.Contracts" Version="10.0.22621.2"/>
+ </ItemGroup>
+</Project>
