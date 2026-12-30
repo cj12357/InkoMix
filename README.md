@@ -1,7 +1,32 @@
 # Inko Mix
-**v0.8.0-beta.1 · Windows 11 · 中文 / English**
+**v0.8.0-beta.1 · Windows 11 · 中文 / [English](#english)**
 
 用同一副耳机同时听手机和电脑的声音。Windows 通过蓝牙接收手机媒体，混合电脑应用的声音，再发送至默认音频输出。
+
+Mix phone and PC audio in one headset. Adjust each side independently.
+
+[下载 Windows 便携版 · Download for Windows](https://github.com/cj12357/InkoMix/releases/tag/v0.8.0-beta.1)
+
+<p align="center">
+  <img src="docs/images/windows-mixer.png" width="620" alt="左图手机 60%、电脑 0%，右图手机 0%、电脑 50%。Phone at 60% with PC at zero, then PC at 50% with phone at zero.">
+  <br>
+  <sub>早期测试版实机截图 · Windows screenshots from v0.6 and v0.7</sub>
+</p>
+
+<details>
+<summary>查看调音、静音和暂停动图 · Watch the controls in action</summary>
+
+<p align="center">
+  <img src="docs/images/controls.gif" width="260" alt="调低手机音量，静音并恢复手机，再暂停并恢复电脑播放。Lower the phone volume, mute and unmute the phone, then pause and resume the PC player.">
+  <br>
+  <sub>v0.8 操作示意动画 · Simulated v0.8 controls</sub>
+</p>
+
+上下拖动调音量。点击设备图标后，出现 **▶** 表示已暂停，出现**斜线**表示仅静音，播放进度仍在继续。再次点击可尝试恢复。
+
+Drag vertically to adjust volume. Click a device icon to pause. **▶** means playback has paused. A **slash** means the audio is muted while playback continues. Click again to resume or unmute.
+
+</details>
 
 ## 快速使用
 1. 在 Releases 下载便携版并完整解压。程序未签名。先调低系统音量。
